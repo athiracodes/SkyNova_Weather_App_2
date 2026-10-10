@@ -125,7 +125,7 @@ export const Weather = () => {
           <>
             <div>{data ? `${data.weather?.[0]?.main}` : "--"}</div>
             <div className="temp">
-              {data ? `${Math.floor(data.main.temp)}°C` : "--°C"}
+              {data ? `${Math.floor(data?.main?.temp)}°C` : "--°C"}
             </div>
             <div className="day">
               <p>
@@ -143,14 +143,14 @@ export const Weather = () => {
               <div className="col-auto">
                 <div className="weather-box hum">
                   <div>Humidity</div>
-                  <div>{data ? `${data?.main.humidity} %` : "--"}</div>
+                  <div>{data ? `${data?.main?.humidity} %` : "--"}</div>
                 </div>
               </div>
 
               <div className="col-auto">
                 <div className="weather-box wind">
                   <div>Wind</div>
-                  <div> {data ? `${data.wind.speed} m/s` : "--"}</div>
+                  <div> {data ? `${data?.wind?.speed} m/s` : "--"}</div>
                 </div>
               </div>
             </div>
