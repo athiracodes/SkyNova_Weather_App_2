@@ -123,7 +123,7 @@ export const Weather = () => {
           </div>
         ) : (
           <>
-            <div>{data ? `${data.weather[0]?.main}` : "--"}</div>
+            <div>{data ? `${data.weather?.[0]?.main}` : "--"}</div>
             <div className="temp">
               {data ? `${Math.floor(data.main.temp)}°C` : "--°C"}
             </div>
