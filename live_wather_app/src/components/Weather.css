@@ -1,0 +1,114 @@
+
+.hum {
+  background-color: antiquewhite;
+}
+
+.wind {
+  background-color: aquamarine;
+}
+
+.weather-box {
+  width: 110px;
+  height: 90px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #333;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.weather-box div:last-child {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.temp {
+  font-size: clamp(32px, 8vw, 56px);
+  font-weight: 700;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.day {
+  color: rgb(227 232 185 / 92%);
+  text-align: center;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 260px;
+}
+
+.weather-container {
+  font-family: "Poppins", sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 !important;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 0;
+  color: black;
+}
+
+/* Keep your existing weather condition classes */
+.weather-container.clear,
+.weather-container.rain,
+.weather-container.drizzle,
+.weather-container.thunderstorm {
+  color: white;
+}
+
+.weather-container.clouds {
+  color: #090e01fa;
+}
+
+.weather-container.snow {
+  color: #263238;
+}
+
+.weather-container.mist,
+.weather-container.haze,
+.weather-container.fog {
+  color: #37474f;
+}
+
+.weather-container.default {
+  color: #212121;
+}
+
+/* Mobile adjustments */
+@media (max-width: 576px) {
+  .weather-container {
+    padding: 20px 12px;
+  }
+
+  .weather-container h3 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .weather-box {
+    width: 38vw;
+    max-width: 130px;
+    height: 85px;
+  }
+
+  .weather-box div:last-child {
+    font-size: 16px;
+  }
+
+  .temp {
+    font-size: 42px;
+  }
+
+  .search-input {
+    max-width: 240px;
+  }
+}
