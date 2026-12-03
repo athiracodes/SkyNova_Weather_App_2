@@ -16,3 +16,10 @@ Responsive and intuitive user interface.
 Technologies Used: React, TypeScript, Vite, React Bootstrap, OpenWeatherMap API, and CSS.
 
 Skynova aims to deliver a simple, attractive, and reliable way to stay updated on the weather, wherever you are.
+
+Key Techs
+
+React
+TypeScript
+Bootstrap
+OpenWeatherMap API

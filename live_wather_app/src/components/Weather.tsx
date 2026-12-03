@@ -40,19 +40,18 @@ export const Weather = () => {
   };
   useEffect(() => {
     const defaultLoc = "Delhi";
-    const defultFetch = async () => {
+    const defaultFetch = async () => {
       try {
         const url = `https://api.openweathermap.org/data/2.5/weather?q=${defaultLoc}&units=Metric&appid=${api_key}`;
         const response = await fetch(url);
         const searchData: WeatherData = await response.json();
-        console.log(searchData);
         setData(searchData);
         setLocation("");
       } catch (error) {
         console.log(error);
       }
     };
-    defultFetch();
+    defaultFetch();
   }, []);
   const search = async () => {
     if (!location.trim()) return;
